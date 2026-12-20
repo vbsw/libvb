@@ -32,7 +32,7 @@ OBJS_APP := $(patsubst $(PROJECT_ROOT)src/app/%.c, $(BUILD_OBJ_DIR)%.o, $(SRC_AP
 OBJS_UTL := $(patsubst $(PROJECT_ROOT)src/utl/%.c, $(BUILD_OBJ_DIR)%.o, $(SRC_UTL))
 OBJS_TST := $(patsubst $(PROJECT_ROOT)test/%.c,   $(BUILD_OBJ_DIR)%.o, $(SRC_TST))
 
-# needed for dependency tracking
+# dependency tracking
 CFLAGS += -MMD -MP
 
 .PHONY: all test clean
