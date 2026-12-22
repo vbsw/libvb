@@ -16,37 +16,39 @@
 extern "C" {
 #endif
 
-typedef int8_t    i8;
-typedef int16_t   i16;
-typedef int32_t   i32;
-typedef int64_t   i64;
-typedef uint8_t   u8;
-typedef uint16_t  u16;
-typedef uint32_t  u32;
-typedef uint64_t  u64;
-typedef float     f32;
-typedef double    f64;
-typedef intptr_t  iN;
-typedef uintptr_t uN;
-typedef char      chr;
-typedef bool      bl;
-typedef size_t    sze;
+typedef int8_t      i8;
+typedef int16_t     i16;
+typedef int32_t     i32;
+typedef int64_t     i64;
+typedef uint8_t     u8;
+typedef uint16_t    u16;
+typedef uint32_t    u32;
+typedef uint64_t    u64;
+typedef float       f32;
+typedef double      f64;
+typedef long double f128;
+typedef intptr_t    iN;
+typedef uintptr_t   uN;
+typedef char        chr;
+typedef bool        bl;
+typedef size_t      sze;
 
-typedef const int8_t    ci8;
-typedef const int16_t   ci16;
-typedef const int32_t   ci32;
-typedef const int64_t   ci64;
-typedef const uint8_t   cu8;
-typedef const uint16_t  cu16;
-typedef const uint32_t  cu32;
-typedef const uint64_t  cu64;
-typedef const float     cf32;
-typedef const double    cf64;
-typedef const intptr_t  ciN;
-typedef const uintptr_t cuN;
-typedef const char      cchr;
-typedef const bool      cbl;
-typedef const size_t    csze;
+typedef const int8_t      ci8;
+typedef const int16_t     ci16;
+typedef const int32_t     ci32;
+typedef const int64_t     ci64;
+typedef const uint8_t     cu8;
+typedef const uint16_t    cu16;
+typedef const uint32_t    cu32;
+typedef const uint64_t    cu64;
+typedef const float       cf32;
+typedef const double      cf64;
+typedef const long double cf128;
+typedef const intptr_t    ciN;
+typedef const uintptr_t   cuN;
+typedef const char        cchr;
+typedef const bool        cbl;
+typedef const size_t      csze;
 
 #ifdef __cplusplus
 }
