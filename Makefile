@@ -12,8 +12,9 @@ ifeq ($(BUILD_MODE),debug)
 	ifeq ($(CREATE_BUILD_DIR),yes)
 		BUILD_DIR := $(BUILD_DIR)/build/debug.$(BUILD_SUB)
 	endif
-	CFLAGS += -g -O1 -Wall -Wextra -fsanitize=address,undefined -fno-omit-frame-pointer
-	LDFLAGS += -fsanitize=address,undefined
+	CFLAGS += -g -O1 -Wall -Wextra -fsanitize=address,undefined -fno-omit-frame-pointer -Wtype-limits -Werror -Wconversion -Wsign-conversion -Wpedantic -Wduplicated-cond -Wlogical-op -fanalyzer 
+	# -static-libasan avoids ordering issues with libraries preloaded via LD_PRELOAD
+	LDFLAGS += -fsanitize=address,undefined -static-libasan
 else
 	ifeq ($(CREATE_BUILD_DIR),yes)
 		BUILD_DIR := $(BUILD_DIR)/build/release.$(BUILD_SUB)
